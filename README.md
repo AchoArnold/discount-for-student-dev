@@ -344,6 +344,8 @@ Table of Contents
 
 * [Student AI Deals](https://aifree.dev/student-ai-deals) [FREE] - A verified list of AI tools and credits students can get free with a student email or GitHub Education, such as Copilot Pro, Azure for Students and JetBrains, with the exact requirements for each.
 
+* * [DevDeals Student Discounts](https://devdeals.dev/student-discounts) - Index of student offers for 29 AI and developer tools, each read on the vendor's official page and dated. Also lists the tools that state they have no student discount.
+
 ## Learning Resources
 
 * [Association of Computing Machinery with Digital Library](https://www.acm.org/membership/membership-options) [DISCOUNT] - Normally access to ACM and their Digital Library cost $198 USD a year, however, current IT and Computer Science students can get access for just $42 USD a year.
