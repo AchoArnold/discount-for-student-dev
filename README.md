@@ -86,6 +86,8 @@ Table of Contents
   
   * [itemis CREATE(formerly Yakindu)](https://info.itemis.com/products/itemis-create/academic/order/) [FREE] - An integrated modelling environment for the specification and development of reactive, event-driven systems based on the concept of state machines. itemis CREATE Professional Edition free after application.
 
+  * [Perch: Coding Agent Monitor](https://perch.run/students) [DISCOUNT] - Mac menu bar app that shows every Claude Code, Codex, Cursor and other AI coding agent session, and lets you approve their requests from your iPhone. Students get 50% off the one-time licence ($14.50 instead of $29) with a code sent to their school email address.
+
 
 ## Version Control
 
