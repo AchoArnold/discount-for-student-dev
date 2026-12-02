@@ -88,6 +88,7 @@ Table of Contents
 
   * [Perch: Coding Agent Monitor](https://perch.run/students) [DISCOUNT] - Mac menu bar app that shows every Claude Code, Codex, Cursor and other AI coding agent session, and lets you approve their requests from your iPhone. Students get 50% off the one-time licence ($14.50 instead of $29) with a code sent to their school email address.
 
+  * [Seqora](https://seqora.dev/education/) [FREE] - Desktop database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server. Pro is free for one year for students and teachers: apply by email from a school address or with a student ID.
 
 ## Version Control
 
