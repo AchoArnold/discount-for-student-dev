@@ -173,6 +173,7 @@ Table of Contents
 * [Glasp](https://glasp.co/students) [FREE] - Highlight and take notes on web pages, PDFs and YouTube videos. Free plan for verified university students.
 * [Remote Frontend Jobs](https://www.remotefrontendjobs.com/junior) [FREE] - Every remote junior and internship developer job from dozens of job boards in one place, with junior email alerts. Sign up with your school email and Pro is free for 2 months: jobs 24 hours early, daily picks with the reasons they match, and AI search. Also for [backend](https://www.remotebackendjobs.com/junior) and [Java](https://www.remotejavajobs.com/junior).
 * [Recordist](https://recordist.app/students?from=edu) [DISCOUNT] - Records and transcribes lectures and calls on your own devices, and recording, transcription and search stay free. Confirm a college or university email for 14 days of Pro and a student discount on Pro.
+* [Emuly](https://emuly.xyz/) [FREE] - Open source Android emulator (Android 16) that runs in your own GitHub Codespace and streams to your browser, so a low-RAM laptop is enough. Free for everyone; with the [GitHub Student Developer Pack](https://education.github.com/pack) you get GitHub Pro, which gives 180 Codespaces core-hours a month (about 45 hours of emulator time).
 
 
 ## PaaS
