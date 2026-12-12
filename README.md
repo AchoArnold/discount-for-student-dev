@@ -177,6 +177,7 @@ Table of Contents
 * [Remote Frontend Jobs](https://www.remotefrontendjobs.com/junior) [FREE] - Every remote junior and internship developer job from dozens of job boards in one place, with junior email alerts. Sign up with your school email and Pro is free for 2 months: jobs 24 hours early, daily picks with the reasons they match, and AI search. Also for [backend](https://www.remotebackendjobs.com/junior) and [Java](https://www.remotejavajobs.com/junior).
 * [Recordist](https://recordist.app/students?from=edu) [DISCOUNT] - Records and transcribes lectures and calls on your own devices, and recording, transcription and search stay free. Confirm a college or university email for 14 days of Pro and a student discount on Pro.
 * [PDF Office](https://pdfoffice.giantrock.org/students) [FREE] - Private PDF editor and converter that runs on your own device (Android, Windows and web). Students get 1 year of Premium free by signing in with a verified .ac.in, .edu or .edu.xx email; no card, no auto-renewal.
+* [Rokvault](https://rokvault.giantrock.org/students/) [FREE] - Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets. Students with a verified .ac.in, .edu or .edu.xx email get 1 year of Premium free; it starts automatically at first sign-in, once per email.
 
 
 ## PaaS
