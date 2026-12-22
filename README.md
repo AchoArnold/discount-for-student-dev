@@ -388,6 +388,7 @@ Table of Contents
 * [Codedex](https://www.codedex.io/github-students) [FREE] - Verified students receive 6 months of Codédex Club, a premium membership for free.
 * [AlgoExpert](https://www.algoexpert.io/github-students) [FREE] - Free access to 20 coding interview questions on AlgoExpert, as well as a 10% discount on all AlgoExpert products.
 * [TCM Security](https://certifications.tcm-sec.com/) [DISCOUNT] - Practical, hands-on cybersecurity certifications (PNPT, PJPT and more). Students get a 20% off coupon.
+* [Nail Excel](https://nailexcel.com/free-excel-course-for-students) [FREE] - Interactive Excel and accounting courses in the browser, with workbook projects and timed interview tests. Students get Pro free for 12 months with a school email.
 
 ##  Data science
 
