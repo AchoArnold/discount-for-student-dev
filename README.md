@@ -90,6 +90,8 @@ Table of Contents
 
   * [Seqora](https://seqora.dev/education/) [FREE] - Desktop database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server. Pro is free for one year for students and teachers: apply by email from a school address or with a student ID.
 
+  * [Mint](https://mintstorage.app/students) [DISCOUNT] - Mac app that gets storage and memory back, including the space Xcode, Claude Code, Codex and Cursor leave behind. Students get 30% off the one-time license for 1 Mac ($27.99 instead of $39.99) with a school email.
+
 ## Version Control
 
   * [Tower](https://www.git-tower.com/students/windows) [FREE] -  Tower for Students provides free access to Tower "Pro" as a student. If you're enrolled as a student, you can use Tower "Pro" for free! Apply with your school email address.
