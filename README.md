@@ -178,6 +178,7 @@ Table of Contents
 * [Recordist](https://recordist.app/students?from=edu) [DISCOUNT] - Records and transcribes lectures and calls on your own devices, and recording, transcription and search stay free. Confirm a college or university email for 14 days of Pro and a student discount on Pro.
 * [PDF Office](https://pdfoffice.giantrock.org/students) [FREE] - Private PDF editor and converter that runs on your own device (Android, Windows and web). Students get 1 year of Premium free by signing in with a verified .ac.in, .edu or .edu.xx email; no card, no auto-renewal.
 * [Rokvault](https://rokvault.giantrock.org/students/) [FREE] - Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets. Students with a verified .ac.in, .edu or .edu.xx email get 1 year of Premium free; it starts automatically at first sign-in, once per email.
+* [Postkey](https://postkey.pro/for/students) [DISCOUNT] - Official-API social media scheduler (21 networks), Instagram DM automation platform, and hosted OAuth 2.1 MCP server for Claude, ChatGPT, and Cursor. Students, campus clubs, and educators get a permanent Free plan (no card) plus 50% off Essential and Create plans with a verified .edu or institutional email.
 
 
 ## PaaS
