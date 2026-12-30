@@ -410,6 +410,8 @@ Table of Contents
 
   * [Free With Your Student ID](https://free.akashmuni.com/student/) [FREE] - Student offers for India, the US, the UK and Canada, each checked on the company's own page. Shows what proof each one needs, and marks the offers that have ended.
 
+  * [Student Perks Anywhere](https://github.com/mamun-abdu/student-perks-anywhere) [FREE] - Free tools, discounts, courses and fellowships for students in any country, with who qualifies, the proof needed and whether a card is required for each one.
+
 # License
 
 [![CC0](https://i.creativecommons.org/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
