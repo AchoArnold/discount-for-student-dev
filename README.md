@@ -390,6 +390,7 @@ Table of Contents
 * [AlgoExpert](https://www.algoexpert.io/github-students) [FREE] - Free access to 20 coding interview questions on AlgoExpert, as well as a 10% discount on all AlgoExpert products.
 * [TCM Security](https://certifications.tcm-sec.com/) [DISCOUNT] - Practical, hands-on cybersecurity certifications (PNPT, PJPT and more). Students get a 20% off coupon.
 * [Nail Excel](https://nailexcel.com/free-excel-course-for-students) [FREE] - Interactive Excel and accounting courses in the browser, with workbook projects and timed interview tests. Students get Pro free for 12 months with a school email.
+* [Nexalys Education](https://nexalys.app/en/education/) [FREE] - Interactive Excel courses and 50 graded exercises in an online workbook, in English and French. Free for students, teachers and schools, with no sign-up.
 
 ##  Data science
 
