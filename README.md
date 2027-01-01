@@ -180,6 +180,7 @@ Table of Contents
 * [Rokvault](https://rokvault.giantrock.org/students/) [FREE] - Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets. Students with a verified .ac.in, .edu or .edu.xx email get 1 year of Premium free; it starts automatically at first sign-in, once per email.
 * [Postkey](https://postkey.pro/for/students) [DISCOUNT] - Official-API social media scheduler (21 networks), Instagram DM automation platform, and hosted OAuth 2.1 MCP server for Claude, ChatGPT, and Cursor. Students, campus clubs, and educators get a permanent Free plan (no card) plus 50% off Essential and Create plans with a verified .edu or institutional email.
 * [Geekflare API](https://geekflare.com/students/) [FREE] - Web scraping, search and screenshot APIs. Students get 20,000 bonus API credits, valid for one year, on top of the free plan's 500 credits a month. Apply with a university email or a GitHub Student Developer Pack account.
+* [Glide for Mac](https://www.glidemac.com/en/#pricing) [DISCOUNT] - Lightweight native Swift mouse utility for macOS (independent external scroll reversal, 120Hz smooth scroll, driverless side buttons, right-click gestures, and 21 window layouts). Students and educators get 35% off lifetime Pro licenses with automatic academic email verification (`.edu`, `.ac.uk`, `.ac.jp`, `.edu.au`).
 * [Omi Plus](https://builditomi.com/students) [FREE] - Four AI products in one plan: Omi CLI (AI engineer for the terminal), Omi Work, Omi Done and Omi TeamUp. Free for six months with a school, college or university address; no card, nothing renews.
 
 ## PaaS
@@ -212,6 +213,8 @@ Table of Contents
 * [Semaphore](https://docs.semaphoreci.com/account-management/discounts/) [FREE / DISCOUNT]- Free account for students and educators with a 25% discount for qualifying schools and institutions.
 
 * [ConfigCat](https://configcat.com/student/) [FREE] - Learn feature flags with the industry leading feature flag service.1000 feature flags, ∞ users for free.
+
+* [JustMac.app](https://justmac.app/en/mac-for-students) [DISCOUNT] - Rent a real Mac in your browser by the day or week to build, sign and upload iOS apps with Xcode without owning a Mac. Students get 10% off one payment with the code STUDENT10.
 
 
 ## Payments
@@ -391,6 +394,7 @@ Table of Contents
 * [AlgoExpert](https://www.algoexpert.io/github-students) [FREE] - Free access to 20 coding interview questions on AlgoExpert, as well as a 10% discount on all AlgoExpert products.
 * [TCM Security](https://certifications.tcm-sec.com/) [DISCOUNT] - Practical, hands-on cybersecurity certifications (PNPT, PJPT and more). Students get a 20% off coupon.
 * [Nail Excel](https://nailexcel.com/free-excel-course-for-students) [FREE] - Interactive Excel and accounting courses in the browser, with workbook projects and timed interview tests. Students get Pro free for 12 months with a school email.
+* [Nexalys Education](https://nexalys.app/en/education/) [FREE] - Interactive Excel courses and 50 graded exercises in an online workbook, in English and French. Free for students, teachers and schools, with no sign-up.
 
 ##  Data science
 
