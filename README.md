@@ -181,6 +181,7 @@ Table of Contents
 * [Postkey](https://postkey.pro/for/students) [DISCOUNT] - Official-API social media scheduler (21 networks), Instagram DM automation platform, and hosted OAuth 2.1 MCP server for Claude, ChatGPT, and Cursor. Students, campus clubs, and educators get a permanent Free plan (no card) plus 50% off Essential and Create plans with a verified .edu or institutional email.
 * [Geekflare API](https://geekflare.com/students/) [FREE] - Web scraping, search and screenshot APIs. Students get 20,000 bonus API credits, valid for one year, on top of the free plan's 500 credits a month. Apply with a university email or a GitHub Student Developer Pack account.
 * [Glide for Mac](https://www.glidemac.com/en/#pricing) [DISCOUNT] - Lightweight native Swift mouse utility for macOS (independent external scroll reversal, 120Hz smooth scroll, driverless side buttons, right-click gestures, and 21 window layouts). Students and educators get 35% off lifetime Pro licenses with automatic academic email verification (`.edu`, `.ac.uk`, `.ac.jp`, `.edu.au`).
+* [Omi Plus](https://builditomi.com/students) [FREE] - Four AI products in one plan: Omi CLI (AI engineer for the terminal), Omi Work, Omi Done and Omi TeamUp. Free for six months with a school, college or university address; no card, nothing renews.
 
 ## PaaS
 
