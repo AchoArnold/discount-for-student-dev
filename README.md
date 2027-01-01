@@ -180,6 +180,7 @@ Table of Contents
 * [Rokvault](https://rokvault.giantrock.org/students/) [FREE] - Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets. Students with a verified .ac.in, .edu or .edu.xx email get 1 year of Premium free; it starts automatically at first sign-in, once per email.
 * [Postkey](https://postkey.pro/for/students) [DISCOUNT] - Official-API social media scheduler (21 networks), Instagram DM automation platform, and hosted OAuth 2.1 MCP server for Claude, ChatGPT, and Cursor. Students, campus clubs, and educators get a permanent Free plan (no card) plus 50% off Essential and Create plans with a verified .edu or institutional email.
 * [Geekflare API](https://geekflare.com/students/) [FREE] - Web scraping, search and screenshot APIs. Students get 20,000 bonus API credits, valid for one year, on top of the free plan's 500 credits a month. Apply with a university email or a GitHub Student Developer Pack account.
+* [Omi Plus](https://builditomi.com/students) [FREE] - Four AI products in one plan: Omi CLI (AI engineer for the terminal), Omi Work, Omi Done and Omi TeamUp. Free for six months with a school, college or university address; no card, nothing renews.
 
 ## PaaS
 
