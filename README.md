@@ -150,6 +150,8 @@ Table of Contents
 
 * [UXPin](https://www.uxpin.com/pricing) [FREE] - is an online tool for UI design, Prototyping, and UX design. comes with a Design UI with code-backed components.
 
+* [Motionmart](https://motionmart.store/pricing?promo=STUDENT50) [DISCOUNT] - Animated components, landing pages, website kits and app UI kits for React, Next.js, Vue, HTML, Tailwind and Motion. Students get 50% off the first month of All-access with the code `STUDENT50`.
+
 ## SaaS
 
 * [TailoredCV.ai](https://tailoredcv.ai/) [DISCOUNT] - Tailor your CVs to match job requirements with AI-powered assistance. Students get a 20% discount on TailoredCV subscriptions using the coupon code `STUDENTS20` at checkout. Start showcasing your skills and experiences effectively today!
