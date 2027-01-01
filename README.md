@@ -212,6 +212,8 @@ Table of Contents
 
 * [ConfigCat](https://configcat.com/student/) [FREE] - Learn feature flags with the industry leading feature flag service.1000 feature flags, ∞ users for free.
 
+* [JustMac.app](https://justmac.app/en/mac-for-students) [DISCOUNT] - Rent a real Mac in your browser by the day or week to build, sign and upload iOS apps with Xcode without owning a Mac. Students get 10% off one payment with the code STUDENT10.
+
 
 ## Payments
 
